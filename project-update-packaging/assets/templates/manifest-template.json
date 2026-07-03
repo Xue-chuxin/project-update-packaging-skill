@@ -1,0 +1,10 @@
+{
+  "files": [
+    "src/example-file.ext",
+    "docs/update-notes/YYYYMMDD-version-update.md"
+  ],
+  "sql": [
+    "db/migrations/001_example.sql"
+  ],
+  "deleted": []
+}

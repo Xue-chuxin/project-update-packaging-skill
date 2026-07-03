@@ -1,0 +1,6 @@
+interface:
+  display_name: "Project Update Packaging"
+  short_description: "Standardize docs and incremental release packages"
+  default_prompt: "Use $project-update-packaging to prepare project docs, update notes, SQL packages, and file update packages for this release."
+policy:
+  allow_implicit_invocation: true

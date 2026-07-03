@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary test output
+update-packages/
+tmp/
+temp/
+.cache/
+
+# Secrets
+.env
+.env.*
